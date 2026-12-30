@@ -101,7 +101,17 @@ export default defineConfig({
                 { text: '西天梵境', link: '/landmarks/beihai/xitianfanjing' }
               ]
             },
-            { text: '景山公园', link: '/landmarks/jingshan/' }
+            {
+              text: '景山公园',
+              link: '/landmarks/jingshan/',
+              collapsed: true,
+              items: [
+                { text: '万春亭', link: '/landmarks/jingshan/wanchun-ting' },
+                { text: '崇祯殉国处', link: '/landmarks/jingshan/chongzhen-xuanguo' },
+                { text: '五方亭', link: '/landmarks/jingshan/wufang-ting' },
+                { text: '绮望楼', link: '/landmarks/jingshan/qiwang-lou' }
+              ]
+            }
           ]
         },
         {
@@ -219,7 +229,8 @@ export default defineConfig({
             { text: '北堂(西什库教堂)', link: '/religion/beitang' },
             { text: '东堂(王府井教堂)', link: '/religion/dongtang' },
             { text: '西堂(西直门教堂)', link: '/religion/xitang' },
-            { text: '东交民巷天主堂', link: '/religion/dongjiaominxiang' }
+            { text: '东交民巷天主堂', link: '/religion/dongjiaominxiang' },
+            { text: '北京天主教堂概览', link: '/religion/catholic-churches' }
           ]
         },
         {
@@ -318,6 +329,36 @@ export default defineConfig({
             { text: '玉渊潭公园', link: '/parks/yuyuantan' },
             { text: '紫竹院公园', link: '/parks/zizhuyuan' },
             { text: '温榆河公园', link: '/parks/wenyuhe' }
+          ]
+        }
+      ],
+      '/guide/': [
+        {
+          text: '行前准备',
+          collapsed: false,
+          items: [
+            { text: '最佳旅行时间', link: '/guide/best-time' },
+            { text: '交通指南', link: '/guide/transportation' },
+            { text: '门票预约', link: '/guide/tickets' },
+            { text: '住宿建议', link: '/guide/accommodation' }
+          ]
+        },
+        {
+          text: '行程规划',
+          collapsed: false,
+          items: [
+            { text: '推荐路线', link: '/guide/routes' },
+            { text: '夜游指南', link: '/guide/nightlife' },
+            { text: '骑行指南', link: '/guide/cycling' },
+            { text: '京郊周边游', link: '/guide/suburban' }
+          ]
+        },
+        {
+          text: '其他',
+          collapsed: false,
+          items: [
+            { text: '话剧地图', link: '/guide/theater' },
+            { text: '注意事项', link: '/guide/tips' }
           ]
         }
       ]

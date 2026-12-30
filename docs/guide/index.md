@@ -12,6 +12,7 @@
 - [夜游指南](/guide/nightlife)
 - [骑行指南](/guide/cycling)
 - [京郊周边游](/guide/suburban)
+- [话剧地图](/guide/theater)
 - [注意事项](/guide/tips)
 
 ## 快速导航
